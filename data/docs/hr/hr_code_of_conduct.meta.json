@@ -1,0 +1,17 @@
+{
+  "doc_id": "hr_code_of_conduct",
+  "title": "Code of Conduct",
+  "department": "HR",
+  "sensitivity": "public",
+  "allowed_roles": [
+    "intern",
+    "employee",
+    "manager",
+    "finance",
+    "hr",
+    "engineering",
+    "legal",
+    "exec"
+  ],
+  "last_updated": "2026-01-02"
+}

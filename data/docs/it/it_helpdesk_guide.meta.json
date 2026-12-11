@@ -1,0 +1,17 @@
+{
+  "doc_id": "it_helpdesk_guide",
+  "title": "IT Helpdesk Guide",
+  "department": "IT",
+  "sensitivity": "public",
+  "allowed_roles": [
+    "intern",
+    "employee",
+    "manager",
+    "finance",
+    "hr",
+    "engineering",
+    "legal",
+    "exec"
+  ],
+  "last_updated": "2026-01-12"
+}

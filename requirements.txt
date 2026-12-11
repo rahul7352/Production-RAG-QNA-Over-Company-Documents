@@ -1,0 +1,9 @@
+chromadb>=1.0
+rank-bm25>=0.2.2
+pymupdf>=1.24
+python-docx>=1.1
+reportlab>=4.0
+numpy>=1.26
+openai>=1.40
+snowballstemmer>=2.2
+cohere>=5

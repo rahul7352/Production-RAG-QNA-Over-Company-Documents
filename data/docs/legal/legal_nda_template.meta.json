@@ -1,0 +1,16 @@
+{
+  "doc_id": "legal_nda_template",
+  "title": "Mutual NDA Template",
+  "department": "Legal",
+  "sensitivity": "internal",
+  "allowed_roles": [
+    "employee",
+    "manager",
+    "finance",
+    "hr",
+    "engineering",
+    "legal",
+    "exec"
+  ],
+  "last_updated": "2026-02-12"
+}

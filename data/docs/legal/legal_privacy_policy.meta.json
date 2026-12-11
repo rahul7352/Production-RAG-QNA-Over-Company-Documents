@@ -1,0 +1,17 @@
+{
+  "doc_id": "legal_privacy_policy",
+  "title": "Privacy Policy",
+  "department": "Legal",
+  "sensitivity": "public",
+  "allowed_roles": [
+    "intern",
+    "employee",
+    "manager",
+    "finance",
+    "hr",
+    "engineering",
+    "legal",
+    "exec"
+  ],
+  "last_updated": "2026-01-08"
+}

@@ -1,0 +1,11 @@
+{
+  "doc_id": "fin_q3_revenue_report",
+  "title": "Q3 Revenue Report",
+  "department": "Finance",
+  "sensitivity": "restricted",
+  "allowed_roles": [
+    "finance",
+    "exec"
+  ],
+  "last_updated": "2026-10-20"
+}

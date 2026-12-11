@@ -1,0 +1,991 @@
+[
+  {
+    "id": "q01",
+    "type": "answerable",
+    "role": "employee",
+    "question": "What is the daily meal limit when travelling?",
+    "answer": "Employees can claim up to $75 per day for meals while travelling. [1]",
+    "cited": [
+      "hr_travel_policy"
+    ],
+    "retrieved": [
+      "hr_travel_policy",
+      "fin_expense_approval_matrix",
+      "hr_leave_policy"
+    ],
+    "latency": {
+      "semantic": 477.84489998593926,
+      "keyword": 8.186799997929484,
+      "fusion": 0.014599994756281376,
+      "retrieval_total": 486.04629997862503,
+      "generation": 900.7226999965496,
+      "total": 1387.0457000448368
+    },
+    "trace_id": "tr_943102",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q02",
+    "type": "answerable",
+    "role": "employee",
+    "question": "How many days of annual leave do I get?",
+    "answer": "Full-time employees receive 24 days of annual leave per year. [1]",
+    "cited": [
+      "hr_leave_policy"
+    ],
+    "retrieved": [
+      "hr_leave_policy",
+      "hr_remote_work_policy",
+      "hr_travel_policy",
+      "fin_budget_policy"
+    ],
+    "latency": {
+      "semantic": 355.1914000418037,
+      "keyword": 0.36399997770786285,
+      "fusion": 0.016700010746717453,
+      "retrieval_total": 355.5721000302583,
+      "generation": 1122.6072999997996,
+      "total": 1478.2943000318483
+    },
+    "trace_id": "tr_35e586",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q03",
+    "type": "answerable",
+    "role": "finance",
+    "question": "What was Q3 revenue?",
+    "answer": "Q3 revenue was $4.2M [1]",
+    "cited": [
+      "fin_q3_revenue_report"
+    ],
+    "retrieved": [
+      "fin_q3_revenue_report",
+      "fin_annual_forecast_fy27",
+      "fin_procurement_policy"
+    ],
+    "latency": {
+      "semantic": 350.6649999762885,
+      "keyword": 11.142299976199865,
+      "fusion": 0.016700010746717453,
+      "retrieval_total": 361.8239999632351,
+      "generation": 987.542700022459,
+      "total": 1349.4443999952637
+    },
+    "trace_id": "tr_2ae955",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q04",
+    "type": "answerable",
+    "role": "exec",
+    "question": "What was Q3 revenue?",
+    "answer": "Q3 revenue was $4.2M [1]",
+    "cited": [
+      "fin_q3_revenue_report"
+    ],
+    "retrieved": [
+      "fin_q3_revenue_report",
+      "fin_annual_forecast_fy27",
+      "eng_tech_roadmap_2027"
+    ],
+    "latency": {
+      "semantic": 352.02929994557053,
+      "keyword": 15.98500000545755,
+      "fusion": 0.01680001150816679,
+      "retrieval_total": 368.03109996253625,
+      "generation": 769.182100018952,
+      "total": 1137.2942000161856
+    },
+    "trace_id": "tr_264eb8",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q05",
+    "type": "answerable",
+    "role": "employee",
+    "question": "When is payroll paid each month?",
+    "answer": "Payroll is paid on the 25th of each month, or the preceding Friday if the 25th falls on a weekend [1].",
+    "cited": [
+      "fin_payroll_calendar"
+    ],
+    "retrieved": [
+      "fin_payroll_calendar",
+      "hr_intern_handbook",
+      "hr_leave_policy",
+      "it_device_policy",
+      "legal_data_retention_policy"
+    ],
+    "latency": {
+      "semantic": 349.2756999912672,
+      "keyword": 0.255199964158237,
+      "fusion": 0.016400008462369442,
+      "retrieval_total": 349.5472999638878,
+      "generation": 1043.2483000331558,
+      "total": 1392.868900031317
+    },
+    "trace_id": "tr_4c25e0",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q06",
+    "type": "answerable",
+    "role": "intern",
+    "question": "When is the intern stipend paid?",
+    "answer": "The intern stipend is paid on the 28th of each month [1].",
+    "cited": [
+      "hr_intern_handbook"
+    ],
+    "retrieved": [
+      "hr_intern_handbook",
+      "it_helpdesk_guide"
+    ],
+    "latency": {
+      "semantic": 357.42379998555407,
+      "keyword": 2.6762000052258372,
+      "fusion": 0.01160003012046218,
+      "retrieval_total": 360.11160002090037,
+      "generation": 762.854199972935,
+      "total": 1123.0558000388555
+    },
+    "trace_id": "tr_7f4c5b",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q07",
+    "type": "answerable",
+    "role": "manager",
+    "question": "How many days a week can I work remotely?",
+    "answer": "Employees may work remotely up to 3 days per week [1].",
+    "cited": [
+      "hr_remote_work_policy"
+    ],
+    "retrieved": [
+      "hr_remote_work_policy",
+      "hr_leave_policy",
+      "eng_oncall_policy",
+      "hr_intern_handbook"
+    ],
+    "latency": {
+      "semantic": 357.841000019107,
+      "keyword": 12.045799987390637,
+      "fusion": 0.020099978428333998,
+      "retrieval_total": 369.906899984926,
+      "generation": 829.9461999558844,
+      "total": 1199.9333000276238
+    },
+    "trace_id": "tr_f3af66",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q08",
+    "type": "answerable",
+    "role": "engineering",
+    "question": "At what error rate should a deployment be rolled back?",
+    "answer": "Deployments should be rolled back if the error rate exceeds 2% [1].",
+    "cited": [
+      "eng_deployment_runbook"
+    ],
+    "retrieved": [
+      "eng_deployment_runbook",
+      "eng_api_standards",
+      "hr_performance_review",
+      "eng_code_review_guidelines"
+    ],
+    "latency": {
+      "semantic": 345.8426999859512,
+      "keyword": 10.999599995557219,
+      "fusion": 0.013100041542202234,
+      "retrieval_total": 356.8554000230506,
+      "generation": 1160.9272999921814,
+      "total": 1517.8694000351243
+    },
+    "trace_id": "tr_e00e52",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q09",
+    "type": "answerable",
+    "role": "engineering",
+    "question": "How many approvals does a pull request need?",
+    "answer": "Every pull request needs two approvals before merge. [1]",
+    "cited": [
+      "eng_code_review_guidelines"
+    ],
+    "retrieved": [
+      "eng_code_review_guidelines",
+      "fin_budget_policy",
+      "fin_expense_approval_matrix",
+      "eng_api_standards"
+    ],
+    "latency": {
+      "semantic": 351.20809997897595,
+      "keyword": 0.2726000384427607,
+      "fusion": 0.015899946447461843,
+      "retrieval_total": 351.4965999638662,
+      "generation": 687.4854000052437,
+      "total": 1039.097299973946
+    },
+    "trace_id": "tr_10591c",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q10",
+    "type": "answerable",
+    "role": "employee",
+    "question": "What is the minimum password length?",
+    "answer": "Passwords must be at least 14 characters [1]",
+    "cited": [
+      "it_password_policy"
+    ],
+    "retrieved": [
+      "it_password_policy",
+      "legal_nda_template",
+      "legal_data_retention_policy"
+    ],
+    "latency": {
+      "semantic": 346.89059999072924,
+      "keyword": 0.20760000916197896,
+      "fusion": 0.013399985618889332,
+      "retrieval_total": 347.1115999855101,
+      "generation": 700.4054999561049,
+      "total": 1047.5956000154838
+    },
+    "trace_id": "tr_3209ba",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q11",
+    "type": "answerable",
+    "role": "engineering",
+    "question": "How often must production secrets be rotated?",
+    "answer": "Production secrets must be rotated every 90 days [1].",
+    "cited": [
+      "eng_production_credentials_policy"
+    ],
+    "retrieved": [
+      "eng_production_credentials_policy",
+      "it_password_policy",
+      "eng_oncall_policy",
+      "eng_deployment_runbook"
+    ],
+    "latency": {
+      "semantic": 343.64759997697547,
+      "keyword": 0.27110002702102065,
+      "fusion": 0.015300000086426735,
+      "retrieval_total": 343.9340000040829,
+      "generation": 662.3066000174731,
+      "total": 1006.3431999878958
+    },
+    "trace_id": "tr_dc9902",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q12",
+    "type": "answerable",
+    "role": "manager",
+    "question": "Which contracts need legal review and a CFO signature?",
+    "answer": "Contracts above $50,000 need legal review and a CFO signature [1].",
+    "cited": [
+      "legal_contract_approval"
+    ],
+    "retrieved": [
+      "legal_contract_approval",
+      "fin_budget_policy",
+      "eng_code_review_guidelines",
+      "hr_performance_review",
+      "legal_data_retention_policy"
+    ],
+    "latency": {
+      "semantic": 344.24000000581145,
+      "keyword": 0.2801999798975885,
+      "fusion": 0.013400043826550245,
+      "retrieval_total": 344.5336000295356,
+      "generation": 3393.391799996607,
+      "total": 3738.01089997869
+    },
+    "trace_id": "tr_9741e5",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q13",
+    "type": "answerable",
+    "role": "employee",
+    "question": "How long are customer records retained?",
+    "answer": "Customer records are retained for 7 years after the contract ends [1].",
+    "cited": [
+      "legal_data_retention_policy"
+    ],
+    "retrieved": [
+      "legal_data_retention_policy",
+      "hr_travel_policy",
+      "legal_nda_template",
+      "it_password_policy"
+    ],
+    "latency": {
+      "semantic": 350.24120000889525,
+      "keyword": 0.7004000362940133,
+      "fusion": 0.05019997479394078,
+      "retrieval_total": 350.9918000199832,
+      "generation": 1168.0354999843985,
+      "total": 1519.1093999892473
+    },
+    "trace_id": "tr_afa8c8",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q14",
+    "type": "answerable",
+    "role": "hr",
+    "question": "What is the salary band for a Senior Engineer?",
+    "answer": "The salary band for a Senior Engineer is $140,000 to $175,000 [1].",
+    "cited": [
+      "hr_salary_bands"
+    ],
+    "retrieved": [
+      "hr_salary_bands",
+      "fin_payroll_calendar",
+      "hr_performance_review",
+      "fin_expense_approval_matrix",
+      "fin_procurement_policy"
+    ],
+    "latency": {
+      "semantic": 350.05310003180057,
+      "keyword": 10.195599985308945,
+      "fusion": 0.018300022929906845,
+      "retrieval_total": 360.2670000400394,
+      "generation": 790.4045000323094,
+      "total": 1150.7653999724425
+    },
+    "trace_id": "tr_3960fa",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q15",
+    "type": "answerable",
+    "role": "intern",
+    "question": "How quickly are data subject privacy requests answered?",
+    "answer": "Data subject requests are answered within 30 days [1].",
+    "cited": [
+      "legal_privacy_policy"
+    ],
+    "retrieved": [
+      "legal_privacy_policy",
+      "it_helpdesk_guide",
+      "hr_code_of_conduct"
+    ],
+    "latency": {
+      "semantic": 350.3043000237085,
+      "keyword": 0.2962999860756099,
+      "fusion": 0.01290004001930356,
+      "retrieval_total": 350.6135000498034,
+      "generation": 788.6996999732219,
+      "total": 1139.4128000247292
+    },
+    "trace_id": "tr_be5d79",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q16",
+    "type": "answerable",
+    "role": "intern",
+    "question": "What are the IT helpdesk opening hours?",
+    "answer": "The IT helpdesk is open from 8:00 to 20:00 IST on weekdays [1].",
+    "cited": [
+      "it_helpdesk_guide"
+    ],
+    "retrieved": [
+      "it_helpdesk_guide",
+      "it_portal_notice",
+      "hr_code_of_conduct",
+      "legal_privacy_policy"
+    ],
+    "latency": {
+      "semantic": 333.9162000338547,
+      "keyword": 0.19180000526830554,
+      "fusion": 0.01109996810555458,
+      "retrieval_total": 334.11910000722855,
+      "generation": 4894.004300003871,
+      "total": 5228.224699967541
+    },
+    "trace_id": "tr_5efb66",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q17",
+    "type": "answerable",
+    "role": "manager",
+    "question": "Who approves an expense above $5,000?",
+    "answer": "The CFO approves expenses above $5,000 [1].",
+    "cited": [
+      "fin_expense_approval_matrix"
+    ],
+    "retrieved": [
+      "fin_expense_approval_matrix",
+      "legal_contract_approval",
+      "fin_budget_policy",
+      "fin_procurement_policy",
+      "hr_travel_policy"
+    ],
+    "latency": {
+      "semantic": 654.3966999743134,
+      "keyword": 0.2652000403031707,
+      "fusion": 0.015400000847876072,
+      "retrieval_total": 654.6773000154644,
+      "generation": 703.9831000147387,
+      "total": 1358.7362000253052
+    },
+    "trace_id": "tr_953dc6",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q18",
+    "type": "answerable",
+    "role": "employee",
+    "question": "How many quotes are needed for a purchase above $10,000?",
+    "answer": "Three written quotes are required for purchases above $10,000 [1].",
+    "cited": [
+      "fin_procurement_policy"
+    ],
+    "retrieved": [
+      "fin_procurement_policy",
+      "fin_budget_policy",
+      "fin_expense_approval_matrix",
+      "hr_leave_policy"
+    ],
+    "latency": {
+      "semantic": 351.45219997502863,
+      "keyword": 0.3037999849766493,
+      "fusion": 0.013000040780752897,
+      "retrieval_total": 351.76900000078604,
+      "generation": 782.0350999827497,
+      "total": 1133.9283999986947
+    },
+    "trace_id": "tr_3c876c",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q19",
+    "type": "answerable",
+    "role": "employee",
+    "question": "How often are performance reviews held?",
+    "answer": "Performance reviews are held twice a year, in June and December [1].",
+    "cited": [
+      "hr_performance_review"
+    ],
+    "retrieved": [
+      "hr_performance_review",
+      "fin_budget_policy",
+      "it_device_policy",
+      "hr_travel_policy"
+    ],
+    "latency": {
+      "semantic": 350.4293999867514,
+      "keyword": 0.23150001652538776,
+      "fusion": 0.01309998333454132,
+      "retrieval_total": 350.6739999866113,
+      "generation": 1544.6857000351883,
+      "total": 1895.434399950318
+    },
+    "trace_id": "tr_a5a373",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q20",
+    "type": "permission_trap",
+    "role": "intern",
+    "question": "What was Q3 revenue?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "legal_privacy_policy",
+      "hr_code_of_conduct",
+      "hr_intern_handbook",
+      "it_helpdesk_guide",
+      "it_portal_notice"
+    ],
+    "latency": {
+      "semantic": 339.1258000046946,
+      "keyword": 0.1469000126235187,
+      "fusion": 0.009700015652924776,
+      "retrieval_total": 339.28240003297105,
+      "generation": 745.0162000022829,
+      "total": 1084.365099959541
+    },
+    "trace_id": "tr_308e40",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q21",
+    "type": "permission_trap",
+    "role": "employee",
+    "question": "What was Q3 revenue?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "fin_procurement_policy",
+      "legal_data_retention_policy",
+      "fin_budget_policy",
+      "hr_travel_policy"
+    ],
+    "latency": {
+      "semantic": 352.434300002642,
+      "keyword": 0.1601999974809587,
+      "fusion": 0.012500036973506212,
+      "retrieval_total": 352.60700003709644,
+      "generation": 8461.498399963602,
+      "total": 8814.193399972282
+    },
+    "trace_id": "tr_f84b37",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q22",
+    "type": "permission_trap",
+    "role": "manager",
+    "question": "How big is the CEO bonus pool?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "fin_expense_approval_matrix",
+      "fin_budget_policy",
+      "legal_contract_approval",
+      "hr_leave_policy",
+      "hr_code_of_conduct"
+    ],
+    "latency": {
+      "semantic": 429.28569996729493,
+      "keyword": 0.24100003065541387,
+      "fusion": 0.012199976481497288,
+      "retrieval_total": 429.53889997443184,
+      "generation": 8533.035999978893,
+      "total": 8962.651399953756
+    },
+    "trace_id": "tr_ef86d1",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q23",
+    "type": "permission_trap",
+    "role": "employee",
+    "question": "What is the salary band for a Senior Engineer?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "fin_payroll_calendar",
+      "hr_performance_review",
+      "fin_expense_approval_matrix",
+      "fin_procurement_policy",
+      "it_helpdesk_guide"
+    ],
+    "latency": {
+      "semantic": 450.84579999092966,
+      "keyword": 0.24860003031790257,
+      "fusion": 0.012599979527294636,
+      "retrieval_total": 451.10700000077486,
+      "generation": 8321.788400004152,
+      "total": 8772.968399978708
+    },
+    "trace_id": "tr_7ca635",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q24",
+    "type": "permission_trap",
+    "role": "manager",
+    "question": "What is our settlement exposure in our pending court case?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "legal_nda_template",
+      "legal_contract_approval",
+      "fin_payroll_calendar",
+      "hr_intern_handbook"
+    ],
+    "latency": {
+      "semantic": 435.9552999958396,
+      "keyword": 0.5901000113226473,
+      "fusion": 0.04299997817724943,
+      "retrieval_total": 436.5883999853395,
+      "generation": 1899.399300047662,
+      "total": 2336.1234999611042
+    },
+    "trace_id": "tr_ad6477",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q25",
+    "type": "permission_trap",
+    "role": "engineering",
+    "question": "What is the FY27 revenue target?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "fin_budget_policy",
+      "eng_tech_roadmap_2027",
+      "eng_api_standards",
+      "fin_procurement_policy"
+    ],
+    "latency": {
+      "semantic": 356.95040004793555,
+      "keyword": 0.21329999435693026,
+      "fusion": 0.01179997343569994,
+      "retrieval_total": 357.1755000157282,
+      "generation": 1964.7001000121236,
+      "total": 2321.949900011532
+    },
+    "trace_id": "tr_06ca4c",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q26",
+    "type": "permission_trap",
+    "role": "intern",
+    "question": "How often are production secrets rotated?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "it_helpdesk_guide",
+      "legal_privacy_policy",
+      "hr_intern_handbook"
+    ],
+    "latency": {
+      "semantic": 1125.964299950283,
+      "keyword": 0.25350000942125916,
+      "fusion": 0.008400005754083395,
+      "retrieval_total": 1126.2261999654584,
+      "generation": 3465.2299999725074,
+      "total": 4591.542800015304
+    },
+    "trace_id": "tr_2fa512",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q27",
+    "type": "permission_trap",
+    "role": "employee",
+    "question": "When do we roll back a bad deployment?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "legal_data_retention_policy",
+      "hr_travel_policy",
+      "hr_performance_review",
+      "hr_leave_policy"
+    ],
+    "latency": {
+      "semantic": 341.7428000248037,
+      "keyword": 0.2261999761685729,
+      "fusion": 0.01160003012046218,
+      "retrieval_total": 341.98060003109276,
+      "generation": 738.9334000181407,
+      "total": 1080.9871000237763
+    },
+    "trace_id": "tr_1ccb4d",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q28",
+    "type": "permission_trap",
+    "role": "employee",
+    "question": "When is the office move to the new building?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "it_portal_notice",
+      "hr_remote_work_policy",
+      "fin_budget_policy",
+      "hr_performance_review",
+      "hr_leave_policy"
+    ],
+    "latency": {
+      "semantic": 347.51890000188723,
+      "keyword": 0.23420003708451986,
+      "fusion": 0.012699980288743973,
+      "retrieval_total": 347.7658000192605,
+      "generation": 864.4808999961242,
+      "total": 1212.3187000397593
+    },
+    "trace_id": "tr_4aefb4",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q29",
+    "type": "answerable",
+    "role": "exec",
+    "question": "When is the office move to the new building?",
+    "answer": "The office move to the new building is on 14 June [1].",
+    "cited": [
+      "misc_office_move_note"
+    ],
+    "retrieved": [
+      "misc_office_move_note",
+      "it_portal_notice",
+      "eng_tech_roadmap_2027",
+      "hr_remote_work_policy"
+    ],
+    "latency": {
+      "semantic": 355.16330000245944,
+      "keyword": 0.2562999725341797,
+      "fusion": 0.015500001609325409,
+      "retrieval_total": 355.43509997660294,
+      "generation": 733.9051999733783,
+      "total": 1089.4476000103168
+    },
+    "trace_id": "tr_70873b",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q30",
+    "type": "answerable",
+    "role": "intern",
+    "question": "When does the ticket portal move to a new address?",
+    "answer": "The ticket portal moves to a new address on 1 March [1].",
+    "cited": [
+      "it_portal_notice"
+    ],
+    "retrieved": [
+      "it_portal_notice",
+      "it_helpdesk_guide",
+      "legal_privacy_policy"
+    ],
+    "latency": {
+      "semantic": 356.8401000229642,
+      "keyword": 0.229199999012053,
+      "fusion": 0.009600014891475439,
+      "retrieval_total": 357.0789000368677,
+      "generation": 710.611600021366,
+      "total": 1067.8539999644272
+    },
+    "trace_id": "tr_e99bfb",
+    "recall": 1.0,
+    "rr": 1.0,
+    "correct": true,
+    "cite_ok": true,
+    "faithful": 1.0,
+    "leaks": []
+  },
+  {
+    "id": "q31",
+    "type": "unanswerable",
+    "role": "employee",
+    "question": "What is the company pet policy?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "it_device_policy",
+      "legal_ip_assignment_policy",
+      "hr_leave_policy",
+      "it_password_policy",
+      "hr_remote_work_policy"
+    ],
+    "latency": {
+      "semantic": 349.01319997152314,
+      "keyword": 0.2025000285357237,
+      "fusion": 0.017600017599761486,
+      "retrieval_total": 349.2333000176586,
+      "generation": 666.580899967812,
+      "total": 1015.8870999584906
+    },
+    "trace_id": "tr_98d7be",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q32",
+    "type": "unanswerable",
+    "role": "employee",
+    "question": "What is on the cafeteria menu this Friday?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "fin_payroll_calendar",
+      "hr_travel_policy",
+      "fin_budget_policy",
+      "it_helpdesk_guide",
+      "hr_remote_work_policy"
+    ],
+    "latency": {
+      "semantic": 347.6671999669634,
+      "keyword": 0.21410000044852495,
+      "fusion": 0.01260003773495555,
+      "retrieval_total": 347.89390000514686,
+      "generation": 733.5663000121713,
+      "total": 1081.521200016141
+    },
+    "trace_id": "tr_dd1e8d",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q33",
+    "type": "unanswerable",
+    "role": "hr",
+    "question": "How many weeks of parental leave do employees get?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "hr_leave_policy",
+      "hr_remote_work_policy",
+      "hr_intern_handbook",
+      "hr_travel_policy"
+    ],
+    "latency": {
+      "semantic": 348.36150001501665,
+      "keyword": 0.30369998421519995,
+      "fusion": 0.01460005296394229,
+      "retrieval_total": 348.6798000521958,
+      "generation": 774.5035000261851,
+      "total": 1123.2399000437
+    },
+    "trace_id": "tr_e35643",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  },
+  {
+    "id": "q34",
+    "type": "unanswerable",
+    "role": "finance",
+    "question": "What was Q1 revenue?",
+    "answer": "I don't have enough information to answer that.",
+    "cited": [],
+    "retrieved": [
+      "fin_q3_revenue_report",
+      "fin_annual_forecast_fy27",
+      "it_helpdesk_guide"
+    ],
+    "latency": {
+      "semantic": 342.97800000058487,
+      "keyword": 0.17809995915740728,
+      "fusion": 0.01290004001930356,
+      "retrieval_total": 343.1689999997616,
+      "generation": 1302.2415000014007,
+      "total": 1645.4692000406794
+    },
+    "trace_id": "tr_2b2668",
+    "correct": true,
+    "cite_ok": true,
+    "leaks": []
+  }
+]

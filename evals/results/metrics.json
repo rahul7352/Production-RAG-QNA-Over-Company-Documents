@@ -1,0 +1,36 @@
+{
+  "recall_at_k": 1.0,
+  "mrr": 1.0,
+  "answer_correctness": 1.0,
+  "citation_accuracy": 1.0,
+  "faithfulness": 1.0,
+  "leak_rate": 0.0,
+  "latency_ms": {
+    "retrieval_total": {
+      "p50": 352.18800001894124,
+      "p95": 545.0671499915185
+    },
+    "generation": {
+      "p50": 847.2135499760043,
+      "p95": 8370.68689998996
+    },
+    "total": {
+      "p50": 1280.8815500175115,
+      "p95": 8787.39714997646
+    }
+  },
+  "n_questions": 34,
+  "by_type_correct": {
+    "answerable": 1.0,
+    "permission_trap": 1.0,
+    "unanswerable": 1.0
+  },
+  "config": {
+    "mode": "hybrid",
+    "k": 5,
+    "rerank": false,
+    "llm": "cohere:command-a-03-2025",
+    "embedder": "cohere:embed-english-v3.0",
+    "chunking": "structure"
+  }
+}

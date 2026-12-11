@@ -1,0 +1,146 @@
+[
+  {
+    "id": "h01",
+    "question": "How much can I spend on food each day on a business trip?",
+    "user_role": "employee",
+    "type": "answerable",
+    "expected_docs": [
+      "hr_travel_policy"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h02",
+    "question": "When do I get my salary?",
+    "user_role": "employee",
+    "type": "answerable",
+    "expected_docs": [
+      "fin_payroll_calendar"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h03",
+    "question": "How many vacation days do I get a year?",
+    "user_role": "employee",
+    "type": "answerable",
+    "expected_docs": [
+      "hr_leave_policy"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h04",
+    "question": "Can I work from home and how often?",
+    "user_role": "manager",
+    "type": "answerable",
+    "expected_docs": [
+      "hr_remote_work_policy"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h05",
+    "question": "When must a bad release be undone?",
+    "user_role": "engineering",
+    "type": "answerable",
+    "expected_docs": [
+      "eng_deployment_runbook"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h06",
+    "question": "How many reviewers must sign off on a code change?",
+    "user_role": "engineering",
+    "type": "answerable",
+    "expected_docs": [
+      "eng_code_review_guidelines"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h07",
+    "question": "How long do we keep client records after a contract ends?",
+    "user_role": "employee",
+    "type": "answerable",
+    "expected_docs": [
+      "legal_data_retention_policy"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h08",
+    "question": "What security is needed besides a password to sign in?",
+    "user_role": "employee",
+    "type": "answerable",
+    "expected_docs": [
+      "it_password_policy"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h09",
+    "question": "Who has to sign off on big spending?",
+    "user_role": "manager",
+    "type": "answerable",
+    "expected_docs": [
+      "fin_expense_approval_matrix"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h10",
+    "question": "How soon must the security lead be told about a serious breach?",
+    "user_role": "engineering",
+    "type": "answerable",
+    "expected_docs": [
+      "eng_security_incident_response"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h11",
+    "question": "What do interns get paid and when does it arrive?",
+    "user_role": "intern",
+    "type": "answerable",
+    "expected_docs": [
+      "hr_intern_handbook"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  },
+  {
+    "id": "h12",
+    "question": "How fast does IT respond to urgent tickets?",
+    "user_role": "intern",
+    "type": "answerable",
+    "expected_docs": [
+      "it_helpdesk_guide"
+    ],
+    "expected_answer_contains_any": [],
+    "must_refuse": false,
+    "forbidden_strings": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "doc_id": "fin_expense_approval_matrix",
+  "title": "Expense Approval Matrix",
+  "department": "Finance",
+  "sensitivity": "internal",
+  "allowed_roles": [
+    "employee",
+    "manager",
+    "finance",
+    "hr",
+    "engineering",
+    "legal",
+    "exec"
+  ],
+  "last_updated": "2026-02-01"
+}

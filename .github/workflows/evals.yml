@@ -1,0 +1,37 @@
+name: RAG evals
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # If neither secret is set (for example on PRs from forks) the pipeline runs in offline mode:
+      # local hashing embedder + extractive generator. Set OPENAI_API_KEY or COHERE_API_KEY for real models.
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - name: Regression tests
+        run: python -m pytest tests -q
+      - name: Build the index
+        run: python rag_pipeline.py ingest --docs data/docs --index index
+      - name: Run eval suite (fails on any threshold miss or any permission leak)
+        run: python evals/run_evals.py
+      - name: Publish metrics table
+        if: always()
+        run: cat evals/results/metrics.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: evals/results/
